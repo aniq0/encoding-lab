@@ -1,0 +1,38 @@
+UTF-8 BYTE LENGTH REPORT
+
+Sample 1:
+Text: Hello, world!
+UTF-8 Byte Length: 13
+Explanation: This sample occupies 13 bytes in UTF-8.
+
+Sample 2:
+Text: é
+UTF-8 Byte Length: 2
+Explanation: This sample occupies 2 bytes in UTF-8.
+
+Sample 3:
+Text: é (NFD)
+UTF-8 Byte Length: 3
+Explanation: This sample occupies 3 bytes in UTF-8.
+
+Sample 4:
+Text: مرحبا
+UTF-8 Byte Length: 10
+Explanation: This sample occupies 10 bytes in UTF-8.
+
+Sample 5:
+Text: नमस्ते
+UTF-8 Byte Length: 18
+Explanation: This sample occupies 18 bytes in UTF-8.
+
+Sample 6:
+Text: 你好
+UTF-8 Byte Length: 6
+Explanation: This sample occupies 6 bytes in UTF-8.
+
+Sample 7:
+Text: 😀
+UTF-8 Byte Length: 4
+Explanation: This sample occupies 4 bytes in UTF-8.
+
+TOTAL UTF-8 BYTE LENGTH: 56
