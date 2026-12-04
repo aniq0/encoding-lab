@@ -1,0 +1,5 @@
+{
+  "original": "D:\\Assignments\\Handling decode errors\\sample_data\\corrupted\\corrupted_02_invalid_byte.txt",
+  "reason": "Strict decoding failed for UTF-8 and cp1252; UTF-8 replacement fallback was used.",
+  "sha256": "c7de4fdaad506145cb9ebd9fd343378fc25db6232654cf99ea8b77bcd04e884d"
+}

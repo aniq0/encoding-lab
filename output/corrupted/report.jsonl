@@ -1,0 +1,3 @@
+{"file": "corrupted_01_invalid_byte.txt", "encoding": "utf-8", "strict": false, "replaced_count": 1, "needs_review": true}
+{"file": "corrupted_02_invalid_byte.txt", "encoding": "utf-8", "strict": false, "replaced_count": 1, "needs_review": true}
+{"file": "corrupted_03_invalid_byte.txt", "encoding": "utf-8", "strict": false, "replaced_count": 1, "needs_review": true}

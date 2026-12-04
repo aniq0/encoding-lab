@@ -1,0 +1,1 @@
+Readable ASCII before invalid byte: Å : readable ASCII after.
