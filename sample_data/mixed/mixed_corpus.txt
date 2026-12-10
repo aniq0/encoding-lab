@@ -1,0 +1,6 @@
+The café opens every morning.
+صبح کا موسم خوبصورت ہے۔
+Damaged text: cafÃ©
+الطلاب يقرأون الدرس بهدوء.
+Double damaged text: cafÃƒÂ©
+छात्र नई किताब पढ़ रहे हैं।

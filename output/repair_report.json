@@ -1,0 +1,99 @@
+{
+  "total_files_processed": 9,
+  "repaired_files": 1,
+  "unchanged_files": 8,
+  "error_files": 0,
+  "total_accepted_repair_rounds": 1,
+  "files": [
+    {
+      "source_file": "sample_data/correct_text/arabic.txt",
+      "output_file": "output/repaired/correct_text/arabic.txt",
+      "original_suspicion_score": 0.0,
+      "final_suspicion_score": 0.0,
+      "accepted_repair_rounds": 0,
+      "original_text": "الطقس جميل في الصباح الباكر.\nقرأ الطلاب الدرس بعناية كبيرة.\nتستخدم المكتبة كتبًا كثيرة مفيدة.\nيتحدث المهندسون عن مشروع البرمجة الجديد.\nيساعد العلم الناس على فهم العالم من حولهم.\n",
+      "repaired_text": "الطقس جميل في الصباح الباكر.\nقرأ الطلاب الدرس بعناية كبيرة.\nتستخدم المكتبة كتبًا كثيرة مفيدة.\nيتحدث المهندسون عن مشروع البرمجة الجديد.\nيساعد العلم الناس على فهم العالم من حولهم.\n",
+      "status": "unchanged"
+    },
+    {
+      "source_file": "sample_data/correct_text/devanagari.txt",
+      "output_file": "output/repaired/correct_text/devanagari.txt",
+      "original_suspicion_score": 0.0,
+      "final_suspicion_score": 0.0,
+      "accepted_repair_rounds": 0,
+      "original_text": "आज मौसम बहुत सुंदर है।\nछात्र नई हिंदी किताब पढ़ रहे हैं।\nपंडित ने प्राचीन ग्रंथों का अध्ययन किया।\nहमारा दल एक उपयोगी कार्यक्रम बना रहा है।\nस्वच्छ पानी स्वस्थ जीवन के लिए आवश्यक है।\n",
+      "repaired_text": "आज मौसम बहुत सुंदर है।\nछात्र नई हिंदी किताब पढ़ रहे हैं।\nपंडित ने प्राचीन ग्रंथों का अध्ययन किया।\nहमारा दल एक उपयोगी कार्यक्रम बना रहा है।\nस्वच्छ पानी स्वस्थ जीवन के लिए आवश्यक है।\n",
+      "status": "unchanged"
+    },
+    {
+      "source_file": "sample_data/correct_text/english.txt",
+      "output_file": "output/repaired/correct_text/english.txt",
+      "original_suspicion_score": 0.0,
+      "final_suspicion_score": 0.0,
+      "accepted_repair_rounds": 0,
+      "original_text": "The quick brown fox crosses the quiet forest.\nClear writing makes information easier to understand.\nOur team met to discuss the new Python project.\nThe library opens at nine in the morning.\nGood tests verify behavior rather than implementation details.\n",
+      "repaired_text": "The quick brown fox crosses the quiet forest.\nClear writing makes information easier to understand.\nOur team met to discuss the new Python project.\nThe library opens at nine in the morning.\nGood tests verify behavior rather than implementation details.\n",
+      "status": "unchanged"
+    },
+    {
+      "source_file": "sample_data/correct_text/european_languages.txt",
+      "output_file": "output/repaired/correct_text/european_languages.txt",
+      "original_suspicion_score": 0.0,
+      "final_suspicion_score": 0.0,
+      "accepted_repair_rounds": 0,
+      "original_text": "São Paulo is famous for its vibrant culture.\nThe scientist studied Ångström and wave measurements.\nCrème brûlée is a delicate French dessert.\nThe reader described a naïve plan in simple terms.\nA bright café overlooks the old European square.\n",
+      "repaired_text": "São Paulo is famous for its vibrant culture.\nThe scientist studied Ångström and wave measurements.\nCrème brûlée is a delicate French dessert.\nThe reader described a naïve plan in simple terms.\nA bright café overlooks the old European square.\n",
+      "status": "unchanged"
+    },
+    {
+      "source_file": "sample_data/correct_text/urdu.txt",
+      "output_file": "output/repaired/correct_text/urdu.txt",
+      "original_suspicion_score": 0.0,
+      "final_suspicion_score": 0.0,
+      "accepted_repair_rounds": 0,
+      "original_text": "آج موسم بہت خوبصورت ہے۔\nمیں نے نئی کتاب پڑھنا شروع کی ہے۔\nطلباء نے اردو ادب کے بارے میں بحث کی۔\nہماری ٹیم نے مفید منصوبہ مکمل کیا۔\nصاف پانی صحت کے لیے ضروری ہے۔\n",
+      "repaired_text": "آج موسم بہت خوبصورت ہے۔\nمیں نے نئی کتاب پڑھنا شروع کی ہے۔\nطلباء نے اردو ادب کے بارے میں بحث کی۔\nہماری ٹیم نے مفید منصوبہ مکمل کیا۔\nصاف پانی صحت کے لیے ضروری ہے۔\n",
+      "status": "unchanged"
+    },
+    {
+      "source_file": "sample_data/mixed/mixed_corpus.txt",
+      "output_file": "output/repaired/mixed/mixed_corpus.txt",
+      "original_suspicion_score": 0.0379746835443038,
+      "final_suspicion_score": 0.0379746835443038,
+      "accepted_repair_rounds": 0,
+      "original_text": "The café opens every morning.\nصبح کا موسم خوبصورت ہے۔\nDamaged text: cafÃ©\nالطلاب يقرأون الدرس بهدوء.\nDouble damaged text: cafÃƒÂ©\nछात्र नई किताब पढ़ रहे हैं।\n",
+      "repaired_text": "The café opens every morning.\nصبح کا موسم خوبصورت ہے۔\nDamaged text: cafÃ©\nالطلاب يقرأون الدرس بهدوء.\nDouble damaged text: cafÃƒÂ©\nछात्र नई किताब पढ़ रहे हैं।\n",
+      "status": "unchanged"
+    },
+    {
+      "source_file": "sample_data/mojibake/double_encoded.txt",
+      "output_file": "output/repaired/mojibake/double_encoded.txt",
+      "original_suspicion_score": 0.0213903743315508,
+      "final_suspicion_score": 0.0213903743315508,
+      "accepted_repair_rounds": 0,
+      "original_text": "# This file was generated by applying UTF-8/cp1252 transformations twice.\nThe double-encoded result begins as cafÃƒÂ©.\nAnother example is cafÃƒÂ©, which needs repeated repair rounds.\nThe file contains both a damaged word and ordinary English.\nConservative repair accepts a round only when suspicion decreases.\nThe final word should become café after two safe repair rounds.\n",
+      "repaired_text": "# This file was generated by applying UTF-8/cp1252 transformations twice.\nThe double-encoded result begins as cafÃƒÂ©.\nAnother example is cafÃƒÂ©, which needs repeated repair rounds.\nThe file contains both a damaged word and ordinary English.\nConservative repair accepts a round only when suspicion decreases.\nThe final word should become café after two safe repair rounds.\n",
+      "status": "unchanged"
+    },
+    {
+      "source_file": "sample_data/mojibake/single_encoded.txt",
+      "output_file": "output/repaired/mojibake/single_encoded.txt",
+      "original_suspicion_score": 0.006756756756756757,
+      "final_suspicion_score": 0.006756756756756757,
+      "accepted_repair_rounds": 0,
+      "original_text": "# This file was generated from UTF-8 text, then decoded as cp1252.\nThe café is open today.\nThe damaged word is cafÃ©.\nCrème brûlée became damaged when encoding was handled incorrectly.\nSão Paulo uses accented characters in its name.\nThe repair tool should recognize these damaged markers safely.\n",
+      "repaired_text": "# This file was generated from UTF-8 text, then decoded as cp1252.\nThe café is open today.\nThe damaged word is cafÃ©.\nCrème brûlée became damaged when encoding was handled incorrectly.\nSão Paulo uses accented characters in its name.\nThe repair tool should recognize these damaged markers safely.\n",
+      "status": "unchanged"
+    },
+    {
+      "source_file": "sample_data/mojibake/smart_quotes.txt",
+      "output_file": "output/repaired/mojibake/smart_quotes.txt",
+      "original_suspicion_score": 0.03151862464183381,
+      "final_suspicion_score": 0.008771929824561403,
+      "accepted_repair_rounds": 1,
+      "original_text": "# Smart quotes were generated by decoding UTF-8 bytes as cp1252.\nHello â€™worldâ€™ â€” welcome to the cafÃ©.\nThe damaged sentence should retain ordinary wording.\nQuotation marks and em dashes are common mojibake markers.\nA safe repair should not alter plain English unnecessarily.\nThis example demonstrates that marker removal is not always enough.\n",
+      "repaired_text": "# Smart quotes were generated by decoding UTF-8 bytes as cp1252.\nHello ’world’ — welcome to the café.\nThe damaged sentence should retain ordinary wording.\nQuotation marks and em dashes are common mojibake markers.\nA safe repair should not alter plain English unnecessarily.\nThis example demonstrates that marker removal is not always enough.\n",
+      "status": "repaired"
+    }
+  ]
+}

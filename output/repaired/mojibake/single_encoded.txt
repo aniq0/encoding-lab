@@ -1,0 +1,6 @@
+# This file was generated from UTF-8 text, then decoded as cp1252.
+The café is open today.
+The damaged word is cafÃ©.
+Crème brûlée became damaged when encoding was handled incorrectly.
+São Paulo uses accented characters in its name.
+The repair tool should recognize these damaged markers safely.

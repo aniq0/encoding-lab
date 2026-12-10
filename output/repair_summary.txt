@@ -1,0 +1,11 @@
+Mojibake Repair Summary
+=======================
+Total files processed: 9
+Repaired files: 1
+Unchanged files: 8
+Errors: 0
+Total accepted repair rounds: 1
+
+The program read UTF-8 text from sample_data, applied only conservative
+mojibake repairs that lowered the suspicion score, and saved copies under
+output/repaired without changing the original sample files.
