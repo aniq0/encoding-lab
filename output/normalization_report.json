@@ -1,0 +1,79 @@
+{
+  "normalization_form": "NFC",
+  "sample_count": 6,
+  "documents": {
+    "document_01_nfc.txt": {
+      "source_file": "sample_data/task05/document_01_nfc.txt",
+      "cleaned_file": "cleaned_documents/document_01_nfc.txt",
+      "original_characters": 215,
+      "cleaned_characters": 215,
+      "characters_removed": 0,
+      "sha256": "a01d8d80b2d1bdb26c71c8b3b9ac254e42b8068115e7f0b0b4e966da001f475a",
+      "changed_by_cleaning": false,
+      "equivalent_documents": [
+        "document_02_decomposed.txt"
+      ]
+    },
+    "document_02_decomposed.txt": {
+      "source_file": "sample_data/task05/document_02_decomposed.txt",
+      "cleaned_file": "cleaned_documents/document_02_decomposed.txt",
+      "original_characters": 220,
+      "cleaned_characters": 215,
+      "characters_removed": 5,
+      "sha256": "a01d8d80b2d1bdb26c71c8b3b9ac254e42b8068115e7f0b0b4e966da001f475a",
+      "changed_by_cleaning": true,
+      "equivalent_documents": [
+        "document_01_nfc.txt"
+      ]
+    },
+    "document_03_invisible.txt": {
+      "source_file": "sample_data/task05/document_03_invisible.txt",
+      "cleaned_file": "cleaned_documents/document_03_invisible.txt",
+      "original_characters": 281,
+      "cleaned_characters": 277,
+      "characters_removed": 4,
+      "sha256": "e187d27730566213a397ef873aa71307aaf9e14b6b9bc2c2b22268737584278d",
+      "changed_by_cleaning": true,
+      "equivalent_documents": []
+    },
+    "document_04_whitespace.txt": {
+      "source_file": "sample_data/task05/document_04_whitespace.txt",
+      "cleaned_file": "cleaned_documents/document_04_whitespace.txt",
+      "original_characters": 251,
+      "cleaned_characters": 239,
+      "characters_removed": 12,
+      "sha256": "c887b721714b76f249f6cea01ef122ede98711263b84fffd2c383a8b15ecb95a",
+      "changed_by_cleaning": true,
+      "equivalent_documents": []
+    },
+    "document_05_urdu.txt": {
+      "source_file": "sample_data/task05/document_05_urdu.txt",
+      "cleaned_file": "cleaned_documents/document_05_urdu.txt",
+      "original_characters": 214,
+      "cleaned_characters": 214,
+      "characters_removed": 0,
+      "sha256": "b3390c8ad3ec9456736178f4ae741a9407de51178ec6fd75174a67fae44cbfca",
+      "changed_by_cleaning": false,
+      "equivalent_documents": []
+    },
+    "document_06_content_changed.txt": {
+      "source_file": "sample_data/task05/document_06_content_changed.txt",
+      "cleaned_file": "cleaned_documents/document_06_content_changed.txt",
+      "original_characters": 222,
+      "cleaned_characters": 222,
+      "characters_removed": 0,
+      "sha256": "8faaa6900725bbda2bfa1186d27c8570d722df97ba97f44845fd74a1dafe9aad",
+      "changed_by_cleaning": false,
+      "equivalent_documents": []
+    }
+  },
+  "equivalent_groups": [
+    {
+      "sha256": "a01d8d80b2d1bdb26c71c8b3b9ac254e42b8068115e7f0b0b4e966da001f475a",
+      "documents": [
+        "document_01_nfc.txt",
+        "document_02_decomposed.txt"
+      ]
+    }
+  ]
+}

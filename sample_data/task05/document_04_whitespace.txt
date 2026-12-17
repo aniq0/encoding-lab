@@ -1,0 +1,5 @@
+  The   first sentence  has extra    spaces.
+The second sentence	has one tab.
+The third sentence uses a non-breaking space.
+The fourth sentence uses a thin space and a narrow non-breaking space.
+  The final sentence has leading and trailing spaces.  

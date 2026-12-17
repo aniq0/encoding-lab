@@ -1,0 +1,26 @@
+{
+  "document_01_nfc.txt": {
+    "sha256": "a01d8d80b2d1bdb26c71c8b3b9ac254e42b8068115e7f0b0b4e966da001f475a",
+    "cleaned_file": "cleaned_documents/document_01_nfc.txt"
+  },
+  "document_02_decomposed.txt": {
+    "sha256": "a01d8d80b2d1bdb26c71c8b3b9ac254e42b8068115e7f0b0b4e966da001f475a",
+    "cleaned_file": "cleaned_documents/document_02_decomposed.txt"
+  },
+  "document_03_invisible.txt": {
+    "sha256": "e187d27730566213a397ef873aa71307aaf9e14b6b9bc2c2b22268737584278d",
+    "cleaned_file": "cleaned_documents/document_03_invisible.txt"
+  },
+  "document_04_whitespace.txt": {
+    "sha256": "c887b721714b76f249f6cea01ef122ede98711263b84fffd2c383a8b15ecb95a",
+    "cleaned_file": "cleaned_documents/document_04_whitespace.txt"
+  },
+  "document_05_urdu.txt": {
+    "sha256": "b3390c8ad3ec9456736178f4ae741a9407de51178ec6fd75174a67fae44cbfca",
+    "cleaned_file": "cleaned_documents/document_05_urdu.txt"
+  },
+  "document_06_content_changed.txt": {
+    "sha256": "8faaa6900725bbda2bfa1186d27c8570d722df97ba97f44845fd74a1dafe9aad",
+    "cleaned_file": "cleaned_documents/document_06_content_changed.txt"
+  }
+}

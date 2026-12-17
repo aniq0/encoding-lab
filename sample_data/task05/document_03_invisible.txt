@@ -1,0 +1,5 @@
+﻿This document begins with a BOM character.
+It also contains a hidden﻿BOM in the middle.
+A zero-width‌joiner and zero-width­soft hyphen are mixed with text.
+The invisible﻿characters should not become visible in the cleaned copy.
+All ordinary sentence content remains easy to read.
